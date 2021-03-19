@@ -10,6 +10,7 @@
 | 2021.03.09 화 | 클라팀과 회의, API Document 작성, Mock Data 작성, Step1 PR 🎉 |
 | 2021.03.10 수 | 팀 휴일 |
 | 2021.03.11 목 | 서버 Repo로 이동, Step1 코드리뷰 피드백 & 리뷰 요청 |
+| 2021.03.19 금 | Step2 PR 🎉 |
 
 ## Discussions
 
